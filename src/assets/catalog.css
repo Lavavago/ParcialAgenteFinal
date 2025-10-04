@@ -1,0 +1,87 @@
+/* Catálogo grid y tarjetas */
+.catalogo {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* siempre 2 columnas */
+  gap: 20px;
+  padding: 20px;
+  background: #f5f5f5;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+.tag {
+  font-size: 1.4rem;
+  font-weight: bold;
+  padding: 15px;
+  color: white;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  white-space: normal;
+  word-break: break-word;
+  min-height: 56px;
+}
+
+.info {
+  padding: 15px;
+}
+
+.info h4 {
+  margin: 0 0 10px;
+  font-size: 1rem;
+  color: #333;
+}
+
+.precio {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #222;
+}
+
+.precio .old {
+  text-decoration: line-through;
+  color: #888;
+  margin-right: 5px;
+}
+
+.estado {
+  font-size: 0.9rem;
+  margin-top: 5px;
+  color: #555;
+}
+
+/* Colores personalizados */
+.agotado .tag {
+  background: #9c27b0; /* morado */
+}
+
+.disponible.lamp .tag {
+  background: #ff9800; /* naranja */
+}
+
+.disponible.est .tag {
+  background: #00bcd4; /* turquesa */
+}
+
+.disponible.esc .tag {
+  background: #f44336; /* rojo */
+}
+
+/* Color por defecto si no hay categoría específica */
+.disponible .tag {
+  background: #003B66; /* azul por defecto */
+}

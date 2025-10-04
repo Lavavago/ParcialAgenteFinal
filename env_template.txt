@@ -1,0 +1,7 @@
+# Configuración de la API de Gemini
+GEMINI_API_KEY=tu_api_key_aqui
+
+# URLs de los servicios
+BACKEND_URL=http://localhost:8000
+CATALOGO_URL=http://localhost:8084
+FRONTEND_URL=http://localhost:5173
