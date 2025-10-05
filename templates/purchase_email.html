@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Confirmación de compra</title>
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; background: #f7f7f9; color: #222; margin: 0; padding: 24px; }
+    .card { max-width: 640px; margin: 0 auto; background: #fff; border-radius: 12px; box-shadow: 0 6px 18px rgba(0,0,0,0.08); overflow: hidden; }
+    .header { background: #111827; color: #fff; padding: 20px 24px; }
+    .header h1 { font-size: 20px; margin: 0; }
+    .content { padding: 24px; }
+    .row { margin-bottom: 12px; }
+    .label { font-weight: 600; color: #374151; width: 140px; display: inline-block; }
+    .value { color: #111827; }
+    .divider { height: 1px; background: #e5e7eb; margin: 16px 0; }
+    .cta { margin-top: 16px; font-size: 14px; color: #6b7280; }
+    .footer { padding: 16px 24px; background: #f9fafb; color: #6b7280; font-size: 12px; }
+  </style>
+  </head>
+<body>
+  <div class="card">
+    <div class="header">
+      <h1>Confirmación de compra</h1>
+    </div>
+    <div class="content">
+      <p>Hola <strong>{{nombre}}</strong>, gracias por tu compra. Aquí están los detalles:</p>
+
+      <div class="row"><span class="label">Producto</span> <span class="value">{{product_name}}</span></div>
+      <div class="row"><span class="label">Cantidad</span> <span class="value">{{cantidad}}</span></div>
+      <div class="row"><span class="label">Teléfono</span> <span class="value">{{telefono}}</span></div>
+      <div class="row"><span class="label">Dirección</span> <span class="value">{{direccion}}</span></div>
+      <div class="row"><span class="label">Notas</span> <span class="value">{{notas}}</span></div>
+
+      <div class="divider"></div>
+      <p class="cta">En breve nos pondremos en contacto para coordinar el envío y la forma de pago. Si necesitas cambiar algún dato, responde este correo.</p>
+    </div>
+    <div class="footer">Gracias por comprar con nosotros.</div>
+  </div>
+</body>
+</html>
